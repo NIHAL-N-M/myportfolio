@@ -1008,6 +1008,41 @@ a:hover .arrow-ne {
   color: var(--ink-muted);
 }
 
+.campus-figure {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.campus-wrap {
+  aspect-ratio: 960 / 292;
+  overflow: hidden;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--mat);
+}
+
+.campus-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  filter: grayscale(100%) contrast(1.06) brightness(1.02);
+  transition: filter 450ms var(--ease), transform 600ms var(--ease);
+}
+
+.campus-wrap:hover img {
+  filter: grayscale(0%) contrast(1.02);
+  transform: scale(1.02);
+}
+
+.campus-cap {
+  font-size: 11px;
+  color: var(--ink-muted);
+  letter-spacing: 0.01em;
+}
+
 .stack-ledger {
   grid-column: 7 / span 6;
   border-top: 1px solid var(--ink);
