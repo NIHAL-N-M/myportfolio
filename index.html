@@ -2,391 +2,1105 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NIHAL MAGANUR</title>
-    <link rel="stylesheet" href="style.css"/>
-    <link rel="stylesheet" href="mediaqueries.css"/>
+    <meta
+      name="description"
+      content="Nihal N Maganur — AI & ML engineer and published researcher building practical software across computer vision, NLP, and speech."
+    />
+    <meta property="og:title" content="Nihal N Maganur — AI & ML Engineer" />
+    <meta
+      property="og:description"
+      content="Selected AI engineering projects (SentinelVision, Gmail Spam Detector), Scopus Q2 research publication, industry internships, and honours."
+    />
+    <meta property="og:type" content="website" />
+    <title>Nihal N Maganur — AI &amp; ML Engineer</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia,serif' font-size='26' letter-spacing='-1'%3ENM%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav id="desktop-nav">
-      <div class="logo">NIHAL MAGANUR</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Expertise</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">NIHAL MAGANUR</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Expertise</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.jpg" alt="NIHAL N M profile picture" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">NIHAL MAGANUR</h1>
-        <p class="section__text__p2">Web Developer</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/Screenshot 2025-05-03 at 5.56.48 PM.png')"
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- NAVIGATION -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="wordmark" aria-label="Nihal N Maganur Home">
+          <span class="wordmark-mark" aria-hidden="true">NM</span>
+          <span class="wordmark-name">Nihal N Maganur</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#research" class="nav-link">Research</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#honours" class="nav-link">Honours</a>
+          <a href="#documents" class="nav-link">Docs</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="./assets/docs/Nihal_N_Maganur_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-outline header-cv"
           >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/nihal-maganur-23b73a295'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/NIHAL-N-M'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-pic.jpg"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Expertise</h3>
-              <p>1 years <br />Frontend Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.E Bachelors Degree <br>In AIML</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              Hi, I'm Nihal N Maganur — an aspiring AI&ML Engineer with a strong passion for building intelligent systems that solve real-world problems. I also have a solid foundation in web development, which allows me to bring ideas to life through clean, functional, and user-friendly web applications. I'm constantly exploring new technologies and love working on innovative projects that blend AI and web tech.
+            CV
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"></path>
+            </svg>
+          </a>
 
+          <button
+            type="button"
+            class="icon-btn mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
 
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Expertise</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Languages</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>React js</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Mongo db</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>REST APIs</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C/C++</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Development tools</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>My SQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git & Github</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>AITools</h3>
-                  <h4>(Figma etc..)</h4>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Bootstrap</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project One</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.linkedin.com/in/nihal-maganur-23b73a295'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/NIHAL-N-M'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:examplemail@gmail.com">nihalmaganur@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/nihal-maganur-23b73a295">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Expertise</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#projects" class="mobile-nav-link"><span>01</span>Projects</a>
+        <a href="#research" class="mobile-nav-link"><span>02</span>Research</a>
+        <a href="#experience" class="mobile-nav-link"><span>03</span>Experience</a>
+        <a href="#honours" class="mobile-nav-link"><span>04</span>Education &amp; Honours</a>
+        <a href="#documents" class="mobile-nav-link"><span>05</span>Documents</a>
+        <a href="#contact" class="mobile-nav-link"><span>06</span>Contact</a>
+        <div class="mobile-drawer-footer">
+          <a
+            href="./assets/docs/Nihal_N_Maganur_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-full"
+          >
+            View CV (PDF)
+          </a>
         </div>
       </nav>
-      <p>Copyright &#169; 2024 Nihal Maganur. All Rights Reserved.</p>
+    </div>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <p class="eyebrow">
+                <span class="status-dot" aria-hidden="true"></span>
+                B.E. AI &amp; ML &middot; JNNCE, Shivamogga &middot; Class of 2027
+              </p>
+
+              <h1 class="hero-title">
+                Nihal N Maganur
+              </h1>
+
+              <p class="hero-subtitle">
+                I build practical AI from research to product &mdash; shipping fast,
+                dependable software across <em>vision</em>, <em>NLP</em>, and
+                <em>speech</em>.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                  View Selected Work
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a
+                  href="./assets/docs/Nihal_N_Maganur_CV.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                >
+                  Download CV
+                </a>
+                <a
+                  href="./assets/docs/Nihal_N_Maganur_Achievements_Booklet.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link hero-dossier-link"
+                >
+                  Achievements Dossier
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+
+              <div class="social-row">
+                <a
+                  href="https://github.com/NIHAL-N-M"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                  </svg>
+                  GitHub
+                </a>
+                <span class="dot-sep" aria-hidden="true"></span>
+                <a
+                  href="https://www.linkedin.com/in/nihal-maganur-23b73a295"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                >
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065Zm1.782 13.019H3.555V9h3.564v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"></path>
+                  </svg>
+                  LinkedIn
+                </a>
+                <span class="dot-sep" aria-hidden="true"></span>
+                <a href="mailto:nihalmagnur@gmail.com" class="social-link">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  nihalmagnur@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <div class="portrait-frame">
+                <img
+                  src="./assets/profile-pic.jpg"
+                  alt="Portrait of Nihal N Maganur"
+                  width="448"
+                  height="448"
+                  loading="eager"
+                />
+              </div>
+              <p class="portrait-caption mono">Shivamogga, Karnataka, India</p>
+            </div>
+          </div>
+
+          <!-- PROOF STRIP -->
+          <div class="proof-strip" aria-label="Highlights">
+            <div class="proof-item">
+              <span class="proof-value">Q2</span>
+              <span class="proof-label">Scopus Journal Paper</span>
+              <span class="proof-meta">EJPRD &middot; Vol. 34(5s), 2026</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">&#8377;2.5L</span>
+              <span class="proof-label">Govt. Startup Grant</span>
+              <span class="proof-meta">NewGen IEDC &middot; DPIIT DIPP250295</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">02</span>
+              <span class="proof-label">Paid Industry Internships</span>
+              <span class="proof-meta">Clavrit &middot; SafeCloak</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">11+</span>
+              <span class="proof-label">Competition Honours</span>
+              <span class="proof-meta">National, State &amp; IEEE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SELECTED PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-index">01</span>
+            <div class="section-header-body">
+              <h2 class="section-title">Selected Projects</h2>
+              <p class="section-desc">
+                End-to-end applied AI systems engineered from model pipeline to deployable interface.
+              </p>
+            </div>
+          </div>
+
+          <div class="projects-list">
+            <!-- PROJECT 1: SENTINELVISION -->
+            <article class="project-card reveal" data-project="sv">
+              <div class="project-gallery">
+                <div class="gallery-stage">
+                  <button
+                    type="button"
+                    class="gallery-zoom-trigger"
+                    data-lightbox-project="sv"
+                    data-lightbox-index="0"
+                    aria-label="Inspect SentinelVision screenshot in full screen"
+                  >
+                    <img
+                      src="./assets/projects/sv-command-center.png"
+                      alt="SentinelVision Command Center dashboard displaying live KPIs and forensic analysis controls"
+                      class="gallery-img"
+                      data-gallery-img="sv"
+                      loading="lazy"
+                    />
+                    <span class="zoom-badge" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                      </svg>
+                      Inspect
+                    </span>
+                  </button>
+                </div>
+                <div class="gallery-tabs" role="tablist" aria-label="SentinelVision interface views">
+                  <button
+                    type="button"
+                    class="gallery-tab is-active"
+                    role="tab"
+                    aria-selected="true"
+                    data-project="sv"
+                    data-index="0"
+                  >
+                    Dashboard
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-project="sv"
+                    data-index="1"
+                  >
+                    Live HUD
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-project="sv"
+                    data-index="2"
+                  >
+                    Registry
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-project="sv"
+                    data-index="3"
+                  >
+                    Geo-Map
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <span class="mono">PROJECT 01</span>
+                  <span class="dot-sep" aria-hidden="true"></span>
+                  <span>Computer Vision &amp; Biometrics</span>
+                  <span class="dot-sep" aria-hidden="true"></span>
+                  <span class="mono">2026</span>
+                </div>
+
+                <h3 class="project-title">SentinelVision</h3>
+                <p class="project-tagline">
+                  Criminal Face Detection, Biometric Identification &amp; Live Geo-Tracking System
+                </p>
+
+                <p class="project-summary">
+                  Self-hosted biometric identification and optical surveillance platform combining
+                  <code>dlib</code> ResNet-34 128-D facial embeddings and OpenCV HOG detection with
+                  a Django command center, forensic photo (JPG/PNG/HEIC) and 1 FPS video clip
+                  analysis, audible live alerts with 15-second cooldown throttling, and chronological
+                  Leaflet.js + Esri ArcGIS movement trails.
+                </p>
+
+                <div class="project-award-note">
+                  <span class="mono">Award</span>
+                  <span>2nd Place &mdash; National AI Product Pitching, GM University (2026)</span>
+                </div>
+
+                <div class="metric-grid" aria-label="SentinelVision key metrics">
+                  <div class="metric-cell">
+                    <span class="metric-val">77.7 ms</span>
+                    <span class="metric-lbl">Frame match</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-val">128-D</span>
+                    <span class="metric-lbl">ResNet-34</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-val">0.002 ms</span>
+                    <span class="metric-lbl">Cached lookup</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-val">0.35&ndash;0.70</span>
+                    <span class="metric-lbl">Tolerance</span>
+                  </div>
+                </div>
+
+                <div class="tag-list" aria-label="Technologies used">
+                  <span class="tag">Python</span>
+                  <span class="tag">Django &amp; DRF</span>
+                  <span class="tag">dlib ResNet-34</span>
+                  <span class="tag">OpenCV</span>
+                  <span class="tag">Leaflet.js &amp; Esri</span>
+                  <span class="tag">Docker</span>
+                </div>
+
+                <div class="project-links">
+                  <a
+                    href="https://github.com/NIHAL-N-M/Criminal_Face_Detection_App"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                  >
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                    </svg>
+                    GitHub Repository
+                  </a>
+                  <a
+                    href="./assets/docs/SentinelVision_Brochure.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    Product Brochure
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 2: GMAIL SPAM DETECTOR -->
+            <article class="project-card project-card--reverse reveal" data-project="gsd">
+              <div class="project-gallery">
+                <div class="gallery-stage">
+                  <button
+                    type="button"
+                    class="gallery-zoom-trigger"
+                    data-lightbox-project="gsd"
+                    data-lightbox-index="0"
+                    aria-label="Inspect Gmail Spam Detector screenshot in full screen"
+                  >
+                    <img
+                      src="./assets/projects/gsd-extension-popup.png"
+                      alt="Gmail Spam Detector extension popup console showing verdict, confidence score, summary, and sender controls"
+                      class="gallery-img"
+                      data-gallery-img="gsd"
+                      loading="lazy"
+                    />
+                    <span class="zoom-badge" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                      </svg>
+                      Inspect
+                    </span>
+                  </button>
+                </div>
+                <div class="gallery-tabs" role="tablist" aria-label="Gmail Spam Detector interface views">
+                  <button
+                    type="button"
+                    class="gallery-tab is-active"
+                    role="tab"
+                    aria-selected="true"
+                    data-project="gsd"
+                    data-index="0"
+                  >
+                    Popup
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-project="gsd"
+                    data-index="1"
+                  >
+                    Inbox Badges
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-project="gsd"
+                    data-index="2"
+                  >
+                    Promo
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-project="gsd"
+                    data-index="3"
+                  >
+                    Safe (HAM)
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <span class="mono">PROJECT 02</span>
+                  <span class="dot-sep" aria-hidden="true"></span>
+                  <span>Applied NLP &amp; Security</span>
+                  <span class="dot-sep" aria-hidden="true"></span>
+                  <span class="mono">v2.8.1 &middot; 2026</span>
+                </div>
+
+                <h3 class="project-title">Gmail Spam Detector</h3>
+                <p class="project-tagline">
+                  Local-First Chrome MV3 Extension with Fine-Tuned DistilBERT &amp; Phishing Defense
+                </p>
+
+                <p class="project-summary">
+                  Privacy-preserving spam, phishing, and promotional classifier running inside Gmail
+                  with zero cloud uploads of email bodies. Fuses a fine-tuned
+                  <code>distilbert-base-uncased</code> model (FastAPI on <code>127.0.0.1:8000</code>)
+                  with full RFC-822 SPF/DKIM/DMARC inspection, <code>Reply-To</code> mismatch checks,
+                  URL threat graph correlation, Message-ID caching, and a local feedback console with
+                  30-day sender-reputation decay.
+                </p>
+
+                <div class="project-award-note">
+                  <span class="mono">Evaluation &middot; 1,320 Test Emails</span>
+                  <span class="mono note-stats">TN 631 &middot; FP 29 &middot; FN 15 &middot; TP 645</span>
+                </div>
+
+                <div class="metric-grid" aria-label="Gmail Spam Detector evaluation metrics">
+                  <div class="metric-cell">
+                    <span class="metric-val">96.67%</span>
+                    <span class="metric-lbl">Accuracy</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-val">97.73%</span>
+                    <span class="metric-lbl">Recall</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-val">99.30%</span>
+                    <span class="metric-lbl">ROC-AUC</span>
+                  </div>
+                  <div class="metric-cell">
+                    <span class="metric-val">96.70%</span>
+                    <span class="metric-lbl">F1-Score</span>
+                  </div>
+                </div>
+
+                <div class="tag-list" aria-label="Technologies used">
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">DistilBERT</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">Chrome MV3</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Docker</span>
+                </div>
+
+                <div class="project-links">
+                  <a
+                    href="https://github.com/NIHAL-N-M/Gmail-Spam-Detector"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                  >
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                    </svg>
+                    GitHub Repository
+                  </a>
+                  <a
+                    href="./assets/docs/Gmail_Spam_Detector_Brochure.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    Product Brochure
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESEARCH & PUBLICATION -->
+      <section class="section" id="research">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-index">02</span>
+            <div class="section-header-body">
+              <h2 class="section-title">Research &amp; Publication</h2>
+              <p class="section-desc">
+                Peer-reviewed work in explainable, lightweight deep learning for clinical speech assessment.
+              </p>
+            </div>
+          </div>
+
+          <article class="paper-block reveal">
+            <div class="paper-top">
+              <span class="badge">Peer-Reviewed &middot; Scopus Q2</span>
+              <span class="mono paper-cite">EJPRD &middot; 2026 &middot; Vol. 34(5s), pp. 125&ndash;141</span>
+            </div>
+
+            <h3 class="paper-title">
+              Explainable and Efficient AI-Based Speech Assessment for Prosthodontic
+              Rehabilitation Using Lightweight Sequential Models
+            </h3>
+
+            <p class="paper-authors">
+              Chetan K R<sup>1</sup> (Prof. &amp; HOD, Dept. of AI &amp; ML, JNNCE) &amp;
+              <strong>Nihal N Maganur</strong><sup>2</sup> &mdash;
+              <em>European Journal of Prosthodontics and Restorative Dentistry</em>
+            </p>
+
+            <p class="paper-abstract">
+              Proposes a compact single-layer Attention-LSTM (1.35M parameters, 9.5 MB, 5.1 ms
+              inference) operating over 40-coefficient MFCC acoustic sequences, paired with soft
+              temporal attention and post-hoc SHAP feature attribution. Designed for reproducible,
+              interpretable chairside speech articulation assessment before and after prosthodontic
+              rehabilitation without heavy compute requirements.
+            </p>
+
+            <div class="paper-timeline" aria-label="Publication timeline">
+              <span><strong class="mono">Rec.</strong> 04 Jun 2026</span>
+              <span class="timeline-arrow" aria-hidden="true">&rarr;</span>
+              <span><strong class="mono">Rev.</strong> 07 Jul 2026</span>
+              <span class="timeline-arrow" aria-hidden="true">&rarr;</span>
+              <span><strong class="mono">Acc.</strong> 13 Jul 2026</span>
+              <span class="timeline-arrow" aria-hidden="true">&rarr;</span>
+              <span class="mono paper-doi">DOI: 10.1922/ejprd.v34i5s.1686</span>
+            </div>
+
+            <div class="table-wrap" role="region" aria-label="Model benchmark comparison across 10 independent runs" tabindex="0">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Model</th>
+                    <th>Train Acc.</th>
+                    <th>External Acc.</th>
+                    <th>F1-Score</th>
+                    <th>ROC-AUC</th>
+                    <th>Params</th>
+                    <th>Latency</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Dense</td>
+                    <td class="mono">93.65% &plusmn;0.89</td>
+                    <td class="mono">89.42% &plusmn;1.12</td>
+                    <td class="mono">0.88 &plusmn;0.03</td>
+                    <td class="mono">0.90 &plusmn;0.03</td>
+                    <td class="mono">0.45M</td>
+                    <td class="mono">2.1 ms</td>
+                  </tr>
+                  <tr>
+                    <td>LSTM</td>
+                    <td class="mono">95.32% &plusmn;0.73</td>
+                    <td class="mono">92.18% &plusmn;0.95</td>
+                    <td class="mono">0.91 &plusmn;0.02</td>
+                    <td class="mono">0.94 &plusmn;0.02</td>
+                    <td class="mono">1.20M</td>
+                    <td class="mono">4.8 ms</td>
+                  </tr>
+                  <tr>
+                    <td>BiLSTM</td>
+                    <td class="mono">94.98% &plusmn;0.76</td>
+                    <td class="mono">91.76% &plusmn;0.98</td>
+                    <td class="mono">0.90 &plusmn;0.03</td>
+                    <td class="mono">0.93 &plusmn;0.03</td>
+                    <td class="mono">2.10M</td>
+                    <td class="mono">7.9 ms</td>
+                  </tr>
+                  <tr class="row-highlight">
+                    <td><strong>Attn-LSTM (Proposed)</strong></td>
+                    <td class="mono"><strong>96.08% &plusmn;0.64</strong></td>
+                    <td class="mono"><strong>94.12% &plusmn;0.82</strong></td>
+                    <td class="mono"><strong>0.93 &plusmn;0.02</strong></td>
+                    <td class="mono"><strong>0.96 &plusmn;0.02</strong></td>
+                    <td class="mono">1.35M</td>
+                    <td class="mono">5.1 ms</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-footnote">
+              Mean &plusmn; 95% confidence interval across 10 independent runs (Tables 2 &amp; 3, EJPRD 2026).
+            </p>
+
+            <div class="paper-actions">
+              <a
+                href="./assets/docs/EJPRD_2026_Speech_Assessment_Paper.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Read Full Paper (PDF)
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+              <a
+                href="https://doi.org/10.1922/ejprd.v34i5s.1686"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                Publisher DOI
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE & VENTURE -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-index">03</span>
+            <div class="section-header-body">
+              <h2 class="section-title">Experience &amp; Venture</h2>
+              <p class="section-desc">
+                Paid industry engineering roles and government-backed startup building.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-list">
+            <article class="timeline-item reveal">
+              <div class="timeline-aside">
+                <span class="mono timeline-date">Sep 2025 &ndash; Present</span>
+                <span class="timeline-sub">Paid Internship &middot; AI Team</span>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-head">
+                  <h3 class="timeline-role">AI Intern &mdash; Clavrit</h3>
+                  <span class="badge-subtle">Stipend: &#8377;75,000</span>
+                </div>
+                <p class="timeline-project">Project: MotoLense (AI Road Safety Application)</p>
+                <ul class="clean-list">
+                  <li>Integrated an automated Optical Character Recognition (OCR) model into the MotoLense production pipeline for road-scene text recognition.</li>
+                  <li>Cleaned and preprocessed real-world visual datasets to reduce noise errors and strengthen OCR generalization performance.</li>
+                  <li>Collaborated with the AI engineering team on repeatable data-preparation standards and model-to-app integration workflows.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-aside">
+                <span class="mono timeline-date">Dec 2025 &ndash; Present</span>
+                <span class="timeline-sub">Govt.-Backed Startup</span>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-head">
+                  <h3 class="timeline-role">Team Leader &mdash; FraudLens Technologies LLP</h3>
+                  <span class="badge-subtle">&#8377;2.5L NewGen IEDC Grant</span>
+                </div>
+                <p class="timeline-project">DPIIT Recognized Startup &middot; Certificate DIPP250295 (Valid through Dec 2035)</p>
+                <ul class="clean-list">
+                  <li>Leading a 5-member team building multi-modal AI vigilance against voice, SMS, and document fraud, mentored by faculty in Dept. of AI &amp; ML, JNNCE.</li>
+                  <li>Awarded &#8377;2.5 Lakh grant funding under the Government of India&rsquo;s NewGen IEDC program and recognized by DPIIT (Ministry of Commerce &amp; Industry).</li>
+                  <li>Placed 1st at the MoE / AICTE IDE Bootcamp (Edition 3, Phase I) pitch competition.</li>
+                </ul>
+                <div class="inline-links">
+                  <a
+                    href="https://github.com/NIHAL-N-M/FruadLens"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-link"
+                  >
+                    GitHub Repository
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="./assets/docs/DPIIT_FraudLens_Certificate.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-link"
+                  >
+                    DPIIT Certificate (PDF)
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-aside">
+                <span class="mono timeline-date">Apr 2026 &ndash; Jul 2026</span>
+                <span class="timeline-sub">Paid Internship &middot; Bengaluru</span>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-head">
+                  <h3 class="timeline-role">Product Development Intern &mdash; SafeCloak</h3>
+                  <span class="badge-subtle">Stipend: &#8377;16,000</span>
+                </div>
+                <p class="timeline-project">Cloaktech Solutions Private Limited &middot; Project: Luggage Terminal (Flutter)</p>
+                <ul class="clean-list">
+                  <li>Earned directly from placing 2nd at <em>Hack for Hire</em> (24-hour national hackathon, Anvesana TBI &middot; PESITM).</li>
+                  <li>Designed and shipped an interactive box visualisation feature in Flutter to clarify storage slot layouts for operators inside the live Luggage Terminal app.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION, SKILLS & HONOURS -->
+      <section class="section" id="honours">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-index">04</span>
+            <div class="section-header-body">
+              <h2 class="section-title">Education, Toolkit &amp; Honours</h2>
+              <p class="section-desc">
+                Academic foundation, core engineering stack, and verified competition podiums.
+              </p>
+            </div>
+          </div>
+
+          <div class="edu-skills-grid reveal">
+            <div class="edu-block">
+              <span class="block-label mono">Education</span>
+              <h3 class="edu-degree">B.E. in Artificial Intelligence &amp; Machine Learning</h3>
+              <p class="edu-school">Jawaharlal Nehru New College of Engineering (JNNCE)</p>
+              <p class="edu-meta">Shivamogga, Karnataka &middot; Affiliated to VTU &middot; 2023 &ndash; 2027</p>
+              <p class="edu-langs">
+                <strong>Languages:</strong> English &middot; Kannada (Native) &middot; Hindi (Fluent) &middot; Japanese (Learning)
+              </p>
+            </div>
+
+            <div class="skills-block">
+              <span class="block-label mono">Technical Toolkit</span>
+              <dl class="skills-dl">
+                <div class="skills-row">
+                  <dt class="mono">Languages</dt>
+                  <dd>Python, C, C++, JavaScript, SQL</dd>
+                </div>
+                <div class="skills-row">
+                  <dt class="mono">AI &amp; ML</dt>
+                  <dd>PyTorch, TensorFlow, DistilBERT &amp; NLP, OpenCV, dlib ResNet-34, Speech / Whisper, SHAP &amp; XAI</dd>
+                </div>
+                <div class="skills-row">
+                  <dt class="mono">Web &amp; Mobile</dt>
+                  <dd>React.js, Node.js, Express.js, Django / DRF, FastAPI, Flutter, HTML, CSS, Bootstrap</dd>
+                </div>
+                <div class="skills-row">
+                  <dt class="mono">Data &amp; Infra</dt>
+                  <dd>MongoDB, MySQL, SQLite, Leaflet.js, Docker, Git &amp; GitHub, REST APIs, Figma</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="honours-wrapper reveal">
+            <div class="honours-bar">
+              <div>
+                <span class="block-label mono">Competition Honours</span>
+                <p class="honours-sub">11 podium finishes across national, state, and campus arenas.</p>
+              </div>
+              <div class="filter-group" role="tablist" aria-label="Filter honours by level">
+                <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+                <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="national">National</button>
+                <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="other">State &amp; Campus</button>
+              </div>
+            </div>
+
+            <div class="honours-list" id="honours-list">
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2026</span>
+                <span class="honour-rank">2nd Place</span>
+                <span class="honour-event">AI Product Pitching &mdash; SentinelVision</span>
+                <span class="honour-org">GM University, Davanagere</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2026</span>
+                <span class="honour-rank">2nd Place</span>
+                <span class="honour-event">Finnovate 2026 &mdash; Equity Statement Analysis</span>
+                <span class="honour-org">GM University, Davanagere</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2026</span>
+                <span class="honour-rank">1st Place</span>
+                <span class="honour-event">FraudLens Pitch &amp; IDE Bootcamp (Ed. 3)</span>
+                <span class="honour-org">MoE &middot; AICTE &middot; Wadhwani &middot; SBI</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2026</span>
+                <span class="honour-rank">1st Place</span>
+                <span class="honour-event">Minds to Market &mdash; Startup Challenge</span>
+                <span class="honour-org">GM Business School, GMU</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2025</span>
+                <span class="honour-rank">Runner-Up</span>
+                <span class="honour-event">IGNITRON 2025 General Championship (Contingent Leader)</span>
+                <span class="honour-org">GM University, Davanagere</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2025</span>
+                <span class="honour-rank">1st Place</span>
+                <span class="honour-event">Finnovate 2025 &mdash; Multi-Round Fintech</span>
+                <span class="honour-org">GM University IGNITRON 2K25</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2025</span>
+                <span class="honour-rank">2nd + Offer</span>
+                <span class="honour-event">Hack for Hire &mdash; 24-Hr National Hackathon</span>
+                <span class="honour-org">Anvesana TBI &middot; PESITM</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="national">
+                <span class="mono honour-year">2025</span>
+                <span class="honour-rank">2nd Place</span>
+                <span class="honour-event">Ideathon 2025 &mdash; Product Ideation</span>
+                <span class="honour-org">GM University, Davanagere</span>
+                <span class="honour-level mono">National</span>
+              </div>
+              <div class="honour-row" data-level="other">
+                <span class="mono honour-year">2025</span>
+                <span class="honour-rank">3rd Place</span>
+                <span class="honour-event">YUGMA TechFest 1.0 &mdash; AgriTech AI</span>
+                <span class="honour-org">JNNCE Innovista</span>
+                <span class="honour-level mono">State</span>
+              </div>
+              <div class="honour-row" data-level="other">
+                <span class="mono honour-year">Campus</span>
+                <span class="honour-rank">1st Place</span>
+                <span class="honour-event">IEEE AI Knowledge Competition (Anveshan)</span>
+                <span class="honour-org">IEEE SB, JNNCE</span>
+                <span class="honour-level mono">Campus</span>
+              </div>
+              <div class="honour-row" data-level="other">
+                <span class="mono honour-year">Campus</span>
+                <span class="honour-rank">2nd Place</span>
+                <span class="honour-event">Random Forest &mdash; Interactive Visualizer App</span>
+                <span class="honour-org">Dept. of AI &amp; ML, JNNCE</span>
+                <span class="honour-level mono">Campus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOCUMENTS & DOSSIER -->
+      <section class="section" id="documents">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-index">05</span>
+            <div class="section-header-body">
+              <h2 class="section-title">Documents &amp; Dossier</h2>
+              <p class="section-desc">
+                Verified PDFs, publication manuscript, and complete academic achievements monograph.
+              </p>
+            </div>
+          </div>
+
+          <div class="docs-grid reveal">
+            <a
+              href="./assets/docs/Nihal_N_Maganur_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="doc-card"
+            >
+              <div class="doc-card-top">
+                <span class="mono doc-type">PDF &middot; 1 PAGE</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </div>
+              <h3 class="doc-title">Curriculum Vitae</h3>
+              <p class="doc-desc">Concise summary of education, skills, internships, publication, and honours.</p>
+            </a>
+
+            <a
+              href="./assets/docs/Nihal_N_Maganur_Achievements_Booklet.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="doc-card"
+            >
+              <div class="doc-card-top">
+                <span class="mono doc-type">PDF &middot; 28 PAGES</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </div>
+              <h3 class="doc-title">Achievements Booklet</h3>
+              <p class="doc-desc">Complete Dec 2026 undergraduate monograph with certificates, grant records, and plates.</p>
+            </a>
+
+            <a
+              href="./assets/docs/EJPRD_2026_Speech_Assessment_Paper.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="doc-card"
+            >
+              <div class="doc-card-top">
+                <span class="mono doc-type">PDF &middot; 17 PAGES</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </div>
+              <h3 class="doc-title">EJPRD Journal Paper</h3>
+              <p class="doc-desc">Published Scopus Q2 manuscript on Attention-LSTM + SHAP speech assessment.</p>
+            </a>
+
+            <a
+              href="./assets/docs/DPIIT_FraudLens_Certificate.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="doc-card"
+            >
+              <div class="doc-card-top">
+                <span class="mono doc-type">PDF &middot; CERT</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </div>
+              <h3 class="doc-title">DPIIT Recognition</h3>
+              <p class="doc-desc">Ministry of Commerce &amp; Industry certificate for FraudLens Technologies LLP (DIPP250295).</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-block reveal">
+            <span class="section-index">06 / CONTACT</span>
+            <h2 class="contact-title">Let&rsquo;s build something meaningful.</h2>
+            <p class="contact-desc">
+              Open to AI/ML engineering roles, applied research collaborations, and graduate study
+              opportunities for 2027.
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:nihalmagnur@gmail.com" class="btn btn-primary">
+                Send an Email
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="copy-email-btn"
+                data-email="nihalmagnur@gmail.com"
+              >
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-details mono">
+              <a href="mailto:nihalmagnur@gmail.com">nihalmagnur@gmail.com</a>
+              <span class="dot-sep" aria-hidden="true"></span>
+              <a href="tel:+919019371809">+91 9019371809</a>
+              <span class="dot-sep" aria-hidden="true"></span>
+              <a href="https://github.com/NIHAL-N-M" target="_blank" rel="noopener noreferrer">github.com/NIHAL-N-M</a>
+              <span class="dot-sep" aria-hidden="true"></span>
+              <a href="https://www.linkedin.com/in/nihal-maganur-23b73a295" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">&copy; 2026 Nihal N Maganur. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#documents">Documents</a>
+          <a href="#top" class="back-top">Back to top &uarr;</a>
+        </div>
+      </div>
     </footer>
-    <script src="script.js"></script>
+
+    <!-- IMAGE LIGHTBOX -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project screenshot viewer"
+      hidden
+    >
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-dialog">
+        <div class="lightbox-bar">
+          <span class="mono lightbox-caption" id="lightbox-caption"></span>
+          <button
+            type="button"
+            class="icon-btn lightbox-close"
+            data-lightbox-close
+            aria-label="Close screenshot viewer"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="lightbox-stage">
+          <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
+          </button>
+          <img src="" alt="" id="lightbox-img" class="lightbox-img" />
+          <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
