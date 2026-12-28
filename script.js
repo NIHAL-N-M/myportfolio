@@ -48,6 +48,68 @@
         caption: "Gmail Spam Detector — 04 / 04 · Safe (HAM) Banner",
       },
     ],
+    awards: [
+      {
+        src: "./assets/awards/01-ignitron-2025-trophy.jpg",
+        alt: "Nihal N Maganur holding IGNITRON 2025 General Championship Runner-Up trophy",
+        caption: "01 / 12 · IGNITRON 2025 General Championship — Runner-Up, GM University",
+      },
+      {
+        src: "./assets/awards/02-ignitron-2025-stage.jpg",
+        alt: "Receiving IGNITRON 2025 General Championship trophy on stage",
+        caption: "02 / 12 · IGNITRON 2025 General Championship — Stage Presentation, GM University",
+      },
+      {
+        src: "./assets/awards/03-ideathon-2025.jpg",
+        alt: "Ideathon 2025 trophy and certificate at GM University",
+        caption: "03 / 12 · Ideathon 2025 — 2nd Place, GM University",
+      },
+      {
+        src: "./assets/awards/04-hack-for-hire-2025.jpg",
+        alt: "Receiving 2nd Place trophy at Hack for Hire 24-hour national hackathon",
+        caption: "04 / 12 · Hack for Hire — 2nd Place + SafeCloak Offer, Anvesana TBI · PESITM",
+      },
+      {
+        src: "./assets/awards/05-finnovate-2025.jpg",
+        alt: "Receiving 1st Place certificate at Finnovate 2025",
+        caption: "05 / 12 · Finnovate 2025 — 1st Place, GM University IGNITRON 2K25",
+      },
+      {
+        src: "./assets/awards/06-minds-to-market-2026.jpg",
+        alt: "Receiving 1st Place certificate at Minds to Market Startup Challenge",
+        caption: "06 / 12 · Minds to Market — 1st Place, GM Business School (2026)",
+      },
+      {
+        src: "./assets/awards/07-ieee-ai-knowledge.jpg",
+        alt: "Receiving 1st Place certificate at IEEE AI Knowledge Competition",
+        caption: "07 / 12 · IEEE AI Knowledge Competition — 1st Place, Anveshan, JNNCE",
+      },
+      {
+        src: "./assets/awards/08-fraudlens-ide-bootcamp-2026.jpg",
+        alt: "Receiving 1st Place at MoE AICTE IDE Bootcamp Edition 3 Phase I",
+        caption: "08 / 12 · FraudLens Pitch & IDE Bootcamp — 1st Place, MoE · AICTE (2026)",
+      },
+      {
+        src: "./assets/awards/09-yugma-techfest-state.jpg",
+        alt: "Receiving 3rd Place certificate at YUGMA TechFest 1.0",
+        caption: "09 / 12 · YUGMA TechFest 1.0 — 3rd Place, Innovista State Symposium, JNNCE",
+      },
+      {
+        src: "./assets/awards/10-finnovate-2026.jpg",
+        alt: "Finnovate 2026 2nd Place trophy and certificate at GM University",
+        caption: "10 / 12 · Finnovate 2026 — 2nd Place, GM University",
+      },
+      {
+        src: "./assets/awards/11-ai-product-pitching-2026.jpg",
+        alt: "AI Product Pitching 2026 2nd Place trophy and certificate at GM University",
+        caption: "11 / 12 · AI Product Pitching 2026 — 2nd Place (SentinelVision), GM University",
+      },
+      {
+        src: "./assets/awards/12-gmu-double-podium-2026.jpg",
+        alt: "Holding two national trophies in front of GM University",
+        caption: "12 / 12 · Double National Finish — Finnovate & AI Pitching, GM University (2026)",
+      },
+    ],
   };
 
   /* 1. Sticky header border & scroll progress hairline ----------------- */
@@ -263,7 +325,52 @@
     });
   });
 
-  /* 8. Copy email ------------------------------------------------------- */
+  /* 8. Award moments continuous marquee --------------------------------- */
+  const track = document.getElementById("awards-track");
+  const toggleAwardBtn = document.getElementById("awards-toggle");
+
+  if (track) {
+    const originals = Array.from(track.querySelectorAll(".award-slide"));
+    if (originals.length) {
+      const inner = document.createElement("div");
+      inner.className = "awards-marquee-inner";
+
+      originals.forEach((slide) => inner.appendChild(slide));
+      originals.forEach((slide) => {
+        const clone = slide.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        clone.querySelectorAll("button").forEach((btn) => btn.setAttribute("tabindex", "-1"));
+        inner.appendChild(clone);
+      });
+
+      track.appendChild(inner);
+
+      // Re-bind lightbox click handler on cloned award buttons
+      inner.querySelectorAll('[aria-hidden="true"] [data-lightbox-project]').forEach((btn) => {
+        btn.addEventListener("click", () => {
+          openLightbox(
+            btn.getAttribute("data-lightbox-project"),
+            Number(btn.getAttribute("data-lightbox-index") || 0),
+            btn
+          );
+        });
+      });
+    }
+
+    if (toggleAwardBtn) {
+      toggleAwardBtn.addEventListener("click", () => {
+        const paused = track.classList.toggle("is-paused");
+        toggleAwardBtn.setAttribute("aria-pressed", String(paused));
+        toggleAwardBtn.setAttribute(
+          "aria-label",
+          paused ? "Resume award photo slider" : "Pause award photo slider"
+        );
+        toggleAwardBtn.textContent = paused ? "Play" : "Pause";
+      });
+    }
+  }
+
+  /* 9. Copy email ------------------------------------------------------- */
   const copyBtn = document.getElementById("copy-email-btn");
   const toast = document.getElementById("toast");
   let toastTimer = null;
